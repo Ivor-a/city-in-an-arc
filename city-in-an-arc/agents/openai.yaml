@@ -1,0 +1,4 @@
+interface:
+  display_name: "City in an Arc"
+  short_description: "用同一条弧线串起山水、风物与街景，制作双语城市宣传短片"
+  default_prompt: "用 $city-in-an-arc 为一座城市制作 20 秒圆弧匹配剪辑，配中英字幕和原创音乐。"

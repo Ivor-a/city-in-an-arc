@@ -1,0 +1,9 @@
+.work/
+films/
+__pycache__/
+.DS_Store
+
+.venv/
+projects/
+/*.mp4
+/*.zip

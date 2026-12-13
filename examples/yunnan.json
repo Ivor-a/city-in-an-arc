@@ -1,0 +1,168 @@
+{
+  "music": "score.wav",
+  "shots": [
+    {
+      "file": "y01.mp4",
+      "frames": 36,
+      "zh": "日照金山",
+      "en": "MEILI AT DAWN",
+      "start": 0.08
+    },
+    {
+      "file": "y02.mp4",
+      "frames": 36,
+      "zh": "元阳梯田",
+      "en": "YUANYANG TERRACES",
+      "start": 0.54,
+      "ink": "dark"
+    },
+    {
+      "file": "y03.mp4",
+      "frames": 24,
+      "zh": "普洱茶山",
+      "en": "PU’ER TEA HILLS",
+      "start": 0.7,
+      "ink": "dark"
+    },
+    {
+      "file": "y04.mp4",
+      "frames": 18,
+      "zh": "春芽",
+      "en": "FIRST FLUSH",
+      "start": 1.7
+    },
+    {
+      "file": "y05.png",
+      "frames": 12,
+      "zh": "茶饼",
+      "en": "PU’ER CAKE"
+    },
+    {
+      "file": "y06.mp4",
+      "frames": 18,
+      "zh": "茶汤",
+      "en": "PU’ER TEA",
+      "start": 0.1
+    },
+    {
+      "file": "y07.png",
+      "frames": 12,
+      "zh": "小粒咖啡",
+      "en": "YUNNAN COFFEE"
+    },
+    {
+      "file": "y08.png",
+      "frames": 12,
+      "zh": "松茸",
+      "en": "MATSUTAKE"
+    },
+    {
+      "file": "y09.mp4",
+      "frames": 24,
+      "zh": "过桥米线",
+      "en": "RICE NOODLES",
+      "start": 1
+    },
+    {
+      "file": "y10.png",
+      "frames": 12,
+      "zh": "鲜花饼",
+      "en": "ROSE PASTRY"
+    },
+    {
+      "file": "y11.png",
+      "frames": 12,
+      "zh": "玫瑰",
+      "en": "ROSE"
+    },
+    {
+      "file": "y12.png",
+      "frames": 12,
+      "zh": "彝绣",
+      "en": "YI EMBROIDERY"
+    },
+    {
+      "file": "y13.png",
+      "frames": 12,
+      "zh": "白族银饰",
+      "en": "BAI SILVER"
+    },
+    {
+      "file": "y14.png",
+      "frames": 12,
+      "zh": "扎染",
+      "en": "INDIGO TIE-DYE",
+      "ink": "dark"
+    },
+    {
+      "file": "y15.png",
+      "frames": 12,
+      "zh": "瓦当",
+      "en": "EAVE TILE",
+      "ink": "dark",
+      "crest": 0.419
+    },
+    {
+      "file": "y17.png",
+      "frames": 12,
+      "zh": "马铃",
+      "en": "CARAVAN BELL"
+    },
+    {
+      "file": "y16.mp4",
+      "frames": 30,
+      "zh": "茶马古道",
+      "en": "TEA HORSE ROAD",
+      "start": 0.7,
+      "ink": "dark",
+      "crest": 0.422
+    },
+    {
+      "file": "y18.mp4",
+      "frames": 18,
+      "zh": "油纸伞",
+      "en": "PAPER PARASOL",
+      "start": 0.35
+    },
+    {
+      "file": "y19.mp4",
+      "frames": 12,
+      "zh": "泼水节",
+      "en": "WATER FESTIVAL",
+      "ink": "dark"
+    },
+    {
+      "file": "y20.png",
+      "frames": 12,
+      "zh": "雨林",
+      "en": "XISHUANGBANNA",
+      "ink": "dark"
+    },
+    {
+      "file": "y21.png",
+      "frames": 12,
+      "zh": "红土地",
+      "en": "DONGCHUAN",
+      "ink": "dark"
+    },
+    {
+      "file": "y22.png",
+      "frames": 12,
+      "zh": "苍山",
+      "en": "CANGSHAN",
+      "ink": "dark"
+    },
+    {
+      "file": "y23.png",
+      "frames": 12,
+      "zh": "洱海",
+      "en": "ERHAI"
+    },
+    {
+      "file": "y24.mp4",
+      "frames": 96,
+      "zh": "云南",
+      "en": "YUNNAN"
+    }
+  ]
+}

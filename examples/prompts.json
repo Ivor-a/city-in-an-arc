@@ -1,0 +1,285 @@
+{
+  "guide": "city-in-an-arc/assets/guide.png",
+  "image": {
+    "model": "GPT Image 2.6 Sunburst",
+    "ratio": "16:9",
+    "template": "USE: A single edge-to-edge, full color, live action frame in a high-end tourism film. Tactile editorial photography, natural imperfections, subtle 35mm grain, fine luminous rim, rich chrome color and atmospheric blacks.\nGEOMETRY: The attached guide is ONLY a two-tone framing stencil. Replace BOTH gray fields with the photograph. Precisely register the main physical contour with its boundary: one huge convex arc arching upward from y=74% at left edge, crest at x=50% y=44%, down to y=74% on right edge. Crop far into the subject. It spills off both sides and the bottom. It belongs in the scene. The upper field is quiet, softly graduated, uncluttered at top center.\nSCENE: {scene}\nStrictly photographic, seamless, unlettered. No lines drawn on top, circular mask, planet effect, frames, graphic design, lettering, typography, logos or watermarks."
+  },
+  "video": {
+    "model": "Seedance 2.5 Flash",
+    "duration": 4,
+    "audio": false,
+    "template": "Single continuous shot, no cuts. 0–4s. {motion} Camera locked to this exact composition, no zoom or pan. Preserve the position, scale and curvature of the original arc throughout. Natural real-time motion from the first frame. Clean photographic image, no titles."
+  },
+  "music": {
+    "model": "Suno V6",
+    "instrumental": true,
+    "seconds": 20,
+    "yunnan": "Instrumental. Precisely twenty-second contemporary minimalist neoclassical motion design score. 120 BPM, ten bars in 4/4. D pentatonic, a clear plucked Chinese moon lute, low felt piano, airy bamboo flute breath, wooden knocks and round resonant analog sub-bass, tender and expansive. A single ringing note on beat one, space, an accumulating syncopated ostinato of short dry pulses and tactile clicks, accelerating subdivisions to a sudden stop after eight bars. One blooming sustained chord for two bars fades to air. Intimate, elegant, dynamic, no vocals, no trailer drums.",
+    "netherlands": "Instrumental. Precisely twenty-second contemporary minimalist neoclassical motion design score. 120 BPM, ten bars in 4/4. Felt piano in D major, pizzicato cello, glassy bicycle-bell tones, muted strings, warm resonant analog low end, light quick Netherlands waterside energy. A single ringing note on beat one, space, an accumulating syncopated ostinato of short dry pulses and tactile clicks, accelerating subdivisions to a sudden stop after eight bars. One blooming sustained chord for two bars fades to air. Intimate, elegant, dynamic, no vocals, no trailer drums."
+  },
+  "yunnan": {
+    "y01": {
+      "zh": "日照金山",
+      "en": "MEILI AT DAWN",
+      "scene": "First sunlight on the snow crown of the Meili range in Yunnan. Compressed long-lens view. The upper edge of a broad rounded snow summit runs along the guide, with slight crags breaking the contour, peach alpenglow tracing the edge. Fluted icy blue shadow gullies fill the foreground. Deep petrol predawn sky grading to powder apricot, pink spindrift blowing right. No sun disc.",
+      "motion": "A backlit wisp of powder snow streams to the right off the summit, sunlight gently grows across the ice fluting, the snow ridge is perfectly anchored."
+    },
+    "y02": {
+      "zh": "元阳梯田",
+      "en": "YUANYANG TERRACES",
+      "scene": "Near-vertical drone photograph over the Honghe Hani rice terraces in Yuanyang at sunrise. The main curved earthen paddy levee is the exact guide arc. Above it, a single still flooded rice paddy reflects a luminous apricot pink sky with mist and NO horizon. BELOW, a succession of ever denser sinuous water steps echo the arc, alternating glints of copper, petrol blue and fine dark ridges. At far left a tiny farmer in a conical straw hat walks the main levee.",
+      "motion": "The farmer takes steady careful steps rightward along the narrow levee, faint expanding ripples in still pink water catch the sun. Fixed aerial view."
+    },
+    "y03": {
+      "zh": "普洱茶山",
+      "en": "PU’ER TEA HILLS",
+      "scene": "Verdant tea garden on a domed hillside in Pu’er, Yunnan. Contour-hugging deep emerald rows of tea recede rhythmically over the hill. Against pale, luminous golden mist, a very small tea picker in indigo with a basket and straw hat on the far RIGHT crest lends scale. Layered hills fade into cream haze. Backlit fresh leaf tips, pure cinematic stillness.",
+      "motion": "Light wind stirs the leaves in waves, morning fog drifts through the valley behind. The tea picker reaches down for a leaf."
+    },
+    "y04": {
+      "zh": "春芽",
+      "en": "FIRST FLUSH",
+      "scene": "Super macro side view of one luminous young Yunnan tea leaf arched over like the horizon, green and translucent, serrated downy edge glowing warm chartreuse on the exact arc. Tiny branching vein structure fills the bottom. One crystal bead of dew balanced on that upper edge at left of center. Extremely shallow jungle green bokeh with a soft ray of dawn light from upper left.",
+      "motion": "The single dew bead quivers then rolls smoothly left along the leaf edge, catching a tiny moving sun reflection. Delicate leaf hairs tremble."
+    },
+    "y05": {
+      "zh": "茶饼",
+      "en": "PU’ER CAKE",
+      "scene": "Front-on macro of the exposed upper edge of a huge unwrapped Yunnan Pu’er tea cake standing vertically. Fibrous twisted leaves of black, rusty amber and umber pressed together fill the entire lower shape like a geological strata. Delicate stray leaf fragments pick up a halo of warm sunlight. Silky near-black forest green backdrop, vapor drifting off to the right."
+    },
+    "y06": {
+      "zh": "茶汤",
+      "en": "PU’ER TEA",
+      "scene": "Tight three-quarter overhead macro of a very full porcelain tea bowl. Its far rim of fine warm ivory ceramic, exactly the arc, catching a tiny gold glint, curves across the frame, with translucent glowing red-amber tea inside below to the edges, a single subtle concentric ripple on the right. Two very thin curls of backlit steam rise on the left against an almost black walnut wood tea room.",
+      "motion": "One wisp of white steam rises curling on the left. A circular ripple travels across the tea from the right, amber caustics dance."
+    },
+    "y07": {
+      "zh": "小粒咖啡",
+      "en": "YUNNAN COFFEE",
+      "scene": "An extreme macro of the top arch of a single medium-roasted coffee bean lying horizontally in the roaster. Fill the bottom with its textured, chestnut, almost oily skin and crosswise wavy central pale fissure. Raking gold backlight illuminates crevices. Out of focus dark copper backdrop with fine stray chaff floating."
+    },
+    "y08": {
+      "zh": "松茸",
+      "en": "MATSUTAKE",
+      "scene": "At soil level in a mossy pine forest in Shangri-La. Super close-up of the chestnut dome of a single growing matsutake mushroom covered with fractured cinnamon scales, glistening with dew and one fallen slender pine needle. No stalk visible. Deep jade-green luminous woodland bokeh, hazy shafts of morning light, a floating spore or two."
+    },
+    "y09": {
+      "zh": "过桥米线",
+      "en": "RICE NOODLES",
+      "scene": "Macro view down into a steaming Yunnan rice noodle bowl. Only the upper curved edge of the huge blue and white patterned porcelain rim is visible, exactly the arc. Below this edge, silky white rice noodles curl in limpid golden chicken broth with tiny droplets, spring onions, quail egg halves and slivers of ham. Smoky, deep blue-black restaurant interior above. Backlight the steam at far right.",
+      "motion": "Thin steam pours off the broth and spirals upward. Tiny ripples drift between the garnish. Backlit highlights shimmer."
+    },
+    "y10": {
+      "zh": "鲜花饼",
+      "en": "ROSE PASTRY",
+      "scene": "Extreme closeup of a torn open round Yunnan rose flower pastry against dark mulberry bakery bokeh. Arch is a golden blistered flaky top crust. Beneath it a sumptuous densely layered filling of translucent crimson candied rose petals in sharp focus. Soft side light on flaking paper-thin pastry, a few crumbs in air."
+    },
+    "y11": {
+      "zh": "玫瑰",
+      "en": "ROSE",
+      "scene": "Morning in a rose field at Anning, Yunnan. Extreme macro. The top of one immense fresh hot pink damask rose is the dome. Overlapping tightly furled rose petals like satin with small precise dewdrops sparkling along the crest. Deep purple tonal bokeh and honey sunlight, delicate translucence. No stem."
+    },
+    "y12": {
+      "zh": "彝绣",
+      "en": "YI EMBROIDERY",
+      "scene": "Extreme macro view of a dome of black cotton cloth taut on a circular frame, richly embroidered with vermilion, fuchsia, yellow and bright green Yunnan Yi peony and ram-horn spiral motifs. Bright threads stand out in tactile relief. The very upmost edge is braided red yarn against almost black claret textile workshop bokeh. No rim above the cloth."
+    },
+    "y13": {
+      "zh": "白族银饰",
+      "en": "BAI SILVER",
+      "scene": "Extreme macro front view of the rounded crown of one antique hammered silver Bai ceremonial headpiece in Yunnan. Fine handcrafted raised relief mountain camellia blossoms, shining twisted filigree borders and a row of tiny silver beads delineate the outer arch against deep midnight indigo bokeh. Rare cool reflected highlights."
+    },
+    "y14": {
+      "zh": "扎染",
+      "en": "INDIGO TIE-DYE",
+      "scene": "Full bleed tactile macro of traditional Dali Bai hand tied indigo cotton, undulating white dotted resist chrysanthemum flowers on raw indigo, spread over a high rounded bamboo hoop hidden within. Its upper selvage curves exactly on the boundary with loose cotton fibers. Background of soft pale powder blue diffused daylight. Indigo and chalk palette."
+    },
+    "y15": {
+      "zh": "瓦当",
+      "en": "EAVE TILE",
+      "scene": "Precise macro, face of one single ancient circular blue-gray terracotta eaves tile at a Bai courtyard in Dali. Its weathered rounded edge is lightly mossy. Relief lotus rosette inside the arc, softened white wall and deep blue sky bokeh behind. Cool silver morning light."
+    },
+    "y17": {
+      "zh": "马铃",
+      "en": "CARAVAN BELL",
+      "scene": "Close-up of the upper half of an ancient round mule caravan brass bell, beautifully battered, with carved rings and a hint of vermilion fringe below. Only this curved section of a spherical brass body seen. Deep warm brown background with creamy golden bokeh gently blurred in the distance."
+    },
+    "y16": {
+      "zh": "茶马古道",
+      "en": "TEA HORSE ROAD",
+      "scene": "Front elevation of a single humpback stone arch bridge in Shaxi, Yunnan spanning a calm stream. Its cobbled top outline follows the arc. One tiny black packhorse led by a carter in a woven straw hat on the left slope; center top background is pale glowing mist. Old brown wooden Chinese courtyard houses on far right. Stone underside frames a luminous stream. Quiet and poetic.",
+      "motion": "The person walks toward the right pulling the packhorse naturally by the lead, both advancing steadily over the bridge. Slow footsteps. The water below sparkles."
+    },
+    "y18": {
+      "zh": "油纸伞",
+      "en": "PAPER PARASOL",
+      "scene": "Looking up close at the leading edge of a fully opened vermilion red Chinese oil-paper parasol. It sweeps up in exactly the given arc, fine bamboo ribs fan out from beyond the lower edge. Backlit raindrops suspended along the rim against blurred deep turquoise rainy bamboo forest. Saturated glowing red.",
+      "motion": "Rain splashes off the umbrella edge, making tiny white sprays, fat beads rolling down the red surface. A gentle wind stirs the leaves at the sides."
+    },
+    "y19": {
+      "zh": "泼水节",
+      "en": "WATER FESTIVAL",
+      "scene": "A splash of water frozen in the air at the Dai Water Splashing Festival in Xishuangbanna. A SINGLE glinting arch of water, with its clear crest exactly the arc, hundreds of crystal droplets catching light at its edges and a falling silver translucent curtain below. Behind it, blurred palm leaves and glints of the golden spire at far right, sunlight, rich teal, joyful.",
+      "motion": "Slow motion. The wave hangs suspended, a thousand backlit droplets breaking away from the arc and scattering outward as the splash begins to fall."
+    },
+    "y20": {
+      "zh": "雨林",
+      "en": "XISHUANGBANNA",
+      "scene": "Dense tropical rainforest of Xishuangbanna, a rounded hill of lush treetops and wild palms with defining individual fronds against layers of radiant pale jade mist. A tiny pair of white egrets pass the right edge. One golden ray rakes the canopy from far left. Nothing manmade."
+    },
+    "y21": {
+      "zh": "红土地",
+      "en": "DONGCHUAN",
+      "scene": "Early golden eve on Dongchuan Red Land near Kunming. A domed rolling hill of vivid rusty vermilion red soil, finely furrowed, patchwork of ocher and dark green farm strips. A single tiny twisted tree perched on the ridge on the far left. Cream blue mountains painted in natural haze, a dramatic warm shaft of light."
+    },
+    "y22": {
+      "zh": "苍山",
+      "en": "CANGSHAN",
+      "scene": "Long lens landscape of Cangshan mountains in Dali, a rolling front ridge of dark spruce woods meets a dense opalescent band of low cloud, lit by last copper rays. Behind are hazy angular slate-blue jagged peaks layered into a pale twilight sky. The foreground ridge makes the exact arc."
+    },
+    "y23": {
+      "zh": "洱海",
+      "en": "ERHAI",
+      "scene": "Aerial view of the edge of a small rounded peninsula in Erhai Lake, Dali. Below arc a dense cluster of authentic white Bai houses with blue-gray tiled roofs and a fringe of dark cypresses, the peninsula curves perfectly. Above it tranquil blue water with a tiny traditional fishing boat near the left trailing a slim rippling wake toward the left, sparkling late afternoon light. No sky."
+    },
+    "y24": {
+      "zh": "云南",
+      "en": "YUNNAN",
+      "scene": "Majestic high wide angle at blue hour. The curved ridge of a Yunnan hillside covered with hundreds of finely detailed cascading black tile roofs of Lijiang Old Town and glowing amber lanterns. A single authentic wooden tiered pagoda stands to the right, dark jagged Jade Dragon Snow Mountain distant through mauve haze. A tranquil deep twilight blue gradient in upper middle.",
+      "motion": "Time lapse: luminous wisps of cloud drift on the snowy peaks. Warm lanterns and windows come alive one after another across the town as sky deepens to twilight. Architecture stationary."
+    }
+  },
+  "netherlands": {
+    "n01": {
+      "zh": "北海沙丘",
+      "en": "NORTH SEA DUNES",
+      "scene": "A single Dutch coastal dune rising in a perfectly arched crest at blue sunrise. Fine clean oat-gold rippled windblown sand, tufts of marram grass along the glowing ridge leaning left, a very small red-jacketed walker far to the right on the ridgeline. Above it, the pale aquamarine North Sea dissolves into a misty, luminous pale salmon sky. Long-lens scenic photograph from an adjacent dune.",
+      "motion": "Wind blows the thin grass toward screen left and carries grains over the crest, the distant red figure walks slowly leftwards."
+    },
+    "n02": {
+      "zh": "海堤",
+      "en": "SEA DIKE",
+      "scene": "True overhead aerial photograph, a single curved narrow pale asphalt cycle path on a Dutch sea dike, following exactly the arc boundary across the frame, two tiny cyclists in scarlet and yellow riding in single file at the left third with long shadows; above that path rippling deep turquoise sea and a fringe of white foam against dark basalt rocks, below the path a lush sloping green grass embankment, grazing coastal sunlight. No sky.",
+      "motion": "The two cyclists pedal swiftly to the right along the curved path, their shadows following naturally, foam moving against the rocks. Fixed top-down view."
+    },
+    "n03": {
+      "zh": "车轮",
+      "en": "BICYCLE",
+      "scene": "Side elevation macro of the very top arc of a single Dutch black city bicycle wheel, enlarged enormously. A slim black rubber tire wet with sparkling rain droplets over a slender brushed steel rim precisely traces the stencil. Many delicate tensioned silver spokes radiate from BEYOND bottom frame. Through the spokes and above is the same very defocused warm ginger Amsterdam canal house bokeh at dawn. No bike frame or fender.",
+      "motion": "The wheel spins clockwise with a hint of motion blur on the spokes and the background houses slide gently left. Droplets glint on rotating rubber. Axle stays fixed relative to camera."
+    },
+    "n04": {
+      "zh": "郁金香",
+      "en": "TULIP",
+      "scene": "Extreme macro, backlit petal of one vermilion red tulip in a Dutch garden. Its round, gently imperfect upper edge exactly defines the arc. Paper-thin striations of crimson and carmine race up towards a burning fine tangerine rim. One bead of dew. Dark teal green distant garden bokeh with one soft amber reflection at far left. Luxury botanical photography.",
+      "motion": "A dew bead slides down the right edge of the petal. Shifting light ripples across translucent red veins as a faint breeze passes."
+    },
+    "n05": {
+      "zh": "利瑟花田",
+      "en": "LISSE",
+      "scene": "True top-down aerial drone photograph of a bulb farm near Lisse, Netherlands. Above the arc: still pale teal drainage pond. Its lower bank is a slender curving farm path following the exact guide, a single miniature yellow tractor far right on it. Below the arc: perfectly straight, extremely long vertical stripes of tulips, dense scarlet, orange, butter-yellow, raspberry and pink rows with green lanes between, very fine individual flower detail."
+    },
+    "n06": {
+      "zh": "风车",
+      "en": "KINDERDIJK",
+      "scene": "Authentic Dutch windmill landscape at Kinderdijk, sun breaking through low fog just after dawn. The shape is the smooth arched crown of the grassy dike in front, lit gold on top and dark green below. One traditional dark octagonal Dutch thatched drainage windmill with four lattice sails stands on the dike on the RIGHT third, small but identifiable, and two much tinier windmills recede far left, soft canal and reeds. Luminous warm gray sky, broad empty space at upper center.",
+      "motion": "The four connected windmill sails turn slowly together counterclockwise around their fixed axle. Grass bends in the wind, sunlight peeks through."
+    },
+    "n07": {
+      "zh": "风帆",
+      "en": "WIND IN CANVAS",
+      "scene": "Dutch windmill sail in extreme close-up, tilted just enough that the wind-billowed worn flax canvas with visible seams makes one dramatic curved billowing upper edge crossing the frame. A single diagonal weathered dark oak spar with rope lashing at the far right, frayed stitching, glowing backlit raw linen against deep cobalt sky, sharp and graphic."
+    },
+    "n08": {
+      "zh": "运河",
+      "en": "CANAL",
+      "scene": "Overhead drone, classic Dutch canal bend in Amsterdam. The canal wall of brick and stone follows the exact arc. Above the arc is softly rippling deep blue-green water and the slender warm wooden launch of a single boat on the right leaving a long white wake following the arc. Below the edge a curved cobble quay, lines of parked bicycles casting long shadows and beautiful burnt orange tiled roofs fill lower corners. No visible signs."
+    },
+    "n09": {
+      "zh": "阿姆斯特丹",
+      "en": "AMSTERDAM",
+      "scene": "Centered front elevation of a single arched Amsterdam red brick canal bridge. Make its elegant upper iron railing match the guide arc, fine lantern at far left, one small cyclist with a mustard raincoat at the right riding up the bridge. The bridge opening below frames reflections of old stepped Dutch gabled townhouses and the canal beyond; background soft terracotta sunlit windows on each side, misty sky through gap at center.",
+      "motion": "The cyclist pedals smoothly left over the arch from the right, coat fluttering. Autumn leaves flutter, soft canal water shimmers."
+    },
+    "n10": {
+      "zh": "代尔夫特蓝",
+      "en": "DELFT BLUE",
+      "scene": "An exquisite antique blue and white Delftware plate standing upright seen face-on. Extreme closeup ONLY the upper part framed. Crisp cobalt blue hand painted Dutch floral scrolls, little stylised tulips and a small sailing ship in the lower center on crackled milky white tin glaze. Rounded edge matches arc against soft rich blue-black background, horizontal window reflection from left."
+    },
+    "n11": {
+      "zh": "豪达奶酪",
+      "en": "GOUDA",
+      "scene": "Extreme close-up of top contour of one whole upright golden Dutch gouda cheese wheel on its side. Curved amber wax rind is thin; a section has been cut away showing the straw-yellow aged buttery interior and a few uneven tiny round eyes. Real cheese crystals, honey side light, very soft dark Dutch cheese market bokeh. No sticker, no writing, no stamp."
+    },
+    "n12": {
+      "zh": "焦糖华夫饼",
+      "en": "STROOPWAFEL",
+      "scene": "Extreme macro, top arc of one vertical, fresh, golden Dutch stroopwafel against an almost black coffee shop background. Diamond waffle lattice face lit by raking morning light. A sliver of thick molten amber caramel running from a tiny seam at the very top trails down just to the right, crisp nut-brown crumbs, a faint steam wisp."
+    },
+    "n13": {
+      "zh": "咖啡",
+      "en": "KOFFIE",
+      "scene": "Amsterdam cafe, overhead close-up of a thin midnight blue ceramic rim defining the arc, thin foamy crema on freshly pulled espresso within the arc, intricate amber eddies, minute bubbles reflecting window light. Curling steam against dark walnut bokeh above."
+    },
+    "n14": {
+      "zh": "迷你松饼",
+      "en": "POFFERTJES",
+      "scene": "In a Dutch street market, extreme low macro shot of the rounded golden crust of a single freshly baked, domed poffertje. Only its shining convex gold top dotted with small brown blisters is seen. Fine white powdered sugar falls in side light against very dark navy blue with tiny warm amber bokeh specks.",
+      "motion": "A brief flurry of icing sugar falls onto the golden crust, sparkling grains bounce in slow motion then settle on top."
+    },
+    "n15": {
+      "zh": "木鞋",
+      "en": "KLOMPEN",
+      "scene": "Extreme close-up, rounded tip of one Dutch traditional marigold yellow wooden clog in side light. The dome is the arching toe with a hand-painted delicate red poppy, black curlicues and green leaves. Weathered brush marks in the lacquer, deep teal defocused artisan workshop backdrop."
+    },
+    "n16": {
+      "zh": "珍珠",
+      "en": "PEARL",
+      "scene": "Intimate extreme macro of a single beautiful ivory natural pearl. The nacre surface defines the arch and fills the lower shape with smooth mother-of-pearl pink, soft gold and blue reflections of a Delft studio leaded window, luminous white glint on right. Above a painterly deep black-blue backdrop, seventeenth century Dutch oil painting lighting, no face, no people."
+    },
+    "n17": {
+      "zh": "向日葵",
+      "en": "SUNFLOWER",
+      "scene": "Extreme botanical macro of the convex fuzzy seed head of one brilliant golden ochre Dutch sunflower, hundreds of spiral florets in sharp detail below the arc edge, backlit tips, a solitary small bee perched on far right. Outer petals almost entirely hidden behind the head. Saturated cobalt sky backdrop."
+    },
+    "n18": {
+      "zh": "星空",
+      "en": "STARRY NIGHT",
+      "scene": "Grazing macro photograph of a thick curving impasto oil brushstroke on an old Dutch canvas. The sweeping edge of thick loaded yellow paint follows the arc. Lower field filled with expressive swirling short ochre, lemon and cobalt brushstrokes, upper field a restful midnight ultramarine oil painted sky with a few painted golden star swirls on the extreme right. Raking light reveals three-dimensional paint ridges."
+    },
+    "n19": {
+      "zh": "拱廊市场",
+      "en": "MARKTHAL",
+      "scene": "Architecture photograph of the crown of the horseshoe shaped Markthal in Rotterdam, round arch of grey gridded stone edges clear against solid cool cobalt blue sky, below it cable-net glass facade reflecting warm fractured colorful mosaic of the painted ceiling within. Compressed close-up of the arch top, no letters or signs."
+    },
+    "n20": {
+      "zh": "鹿特丹港",
+      "en": "ROTTERDAM",
+      "scene": "Overhead aerial photograph of Port of Rotterdam. A gigantic rounded concrete harbor quay at exactly this arc, filled below edge with a mesmerizing tapestry of neat rows of red, blue, orange and white shipping containers in dramatic sunset sidelight. Above is deep teal water with a small red tugboat to the far left trailing white wash."
+    },
+    "n21": {
+      "zh": "出海",
+      "en": "SETTING SAIL",
+      "scene": "Extreme close aerial view, masthead vantage looking straight down at the sweeping arch of a white sailing yacht bow, narrow polished teak edging curved like guide with taut braided line, teak planking and red coiled rope down low. At the upper side, midnight blue North Sea churning white spray against bow."
+    },
+    "n22": {
+      "zh": "瓦登海",
+      "en": "WADDEN SEA",
+      "scene": "Straight down aerial drone view of one sandbank in the Wadden Sea at low tide. The tip of the huge rounded sandbank is the precise arc. Wet sand in shining rose copper with intricate treelike tidal channels. A flock of tiny white wheeling seabirds along the surf line under the dark teal flat water in the top half.",
+      "motion": "The flock of small white birds sweeps to the right following the shoreline, wings beating. Tiny ripples of surf trace the shore. Top-down view."
+    },
+    "n23": {
+      "zh": "滑冰",
+      "en": "ICE SKATING",
+      "scene": "High overhead view of a frozen Dutch lake in winter. An elegant single broad curve of ice skating track defines the arc between pale frosted blue ice above with natural cracks and dark glossy navy ice below. Three tiny skaters in a line far left, one bright orange and two dark coats. Sharp long shadows on the ice. Snow-dusted reeds along lower corners.",
+      "motion": "The three ice skaters glide quickly rightward in a line along the curved track, leaving trails of powder. Their shadows follow. Locked aerial view."
+    },
+    "n24": {
+      "zh": "荷兰",
+      "en": "THE NETHERLANDS",
+      "scene": "Aerial cinematic cityscape of Amsterdam at blue hour from high up. One broad canal curves exactly like the guide arc around very detailed beautiful Dutch canal houses with luminous amber windows, red roofs, a narrow quayside lined with warm street lamps. Water above the arc is midnight blue, glistening reflections. A luminous glass canal cruise boat hugs the curve on the far right. No sky.",
+      "motion": "The illuminated canal boat glides to the left along the quay, trailing delicate ripples. Golden reflections dance on the water, building lights come on. Stationary rooftops."
+    }
+  }
+}

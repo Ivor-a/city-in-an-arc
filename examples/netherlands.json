@@ -1,0 +1,165 @@
+{
+  "music": "score.wav",
+  "shots": [
+    {
+      "file": "n01.mp4",
+      "frames": 36,
+      "zh": "北海沙丘",
+      "en": "NORTH SEA DUNES",
+      "start": 0.28,
+      "ink": "dark"
+    },
+    {
+      "file": "n02.mp4",
+      "frames": 30,
+      "zh": "海堤",
+      "en": "SEA DIKE",
+      "start": 0.8
+    },
+    {
+      "file": "n03.mp4",
+      "frames": 18,
+      "zh": "车轮",
+      "en": "BICYCLE",
+      "start": 0.75,
+      "ink": "dark"
+    },
+    {
+      "file": "n04.mp4",
+      "frames": 24,
+      "zh": "郁金香",
+      "en": "TULIP",
+      "start": 0.42
+    },
+    {
+      "file": "n05.png",
+      "frames": 18,
+      "zh": "利瑟花田",
+      "en": "LISSE",
+      "ink": "dark"
+    },
+    {
+      "file": "n06.mp4",
+      "frames": 30,
+      "zh": "风车",
+      "en": "KINDERDIJK",
+      "start": 0.3,
+      "ink": "dark"
+    },
+    {
+      "file": "n07.png",
+      "frames": 12,
+      "zh": "风帆",
+      "en": "WIND IN CANVAS"
+    },
+    {
+      "file": "n08.png",
+      "frames": 12,
+      "zh": "运河",
+      "en": "CANAL"
+    },
+    {
+      "file": "n09.mp4",
+      "frames": 24,
+      "zh": "阿姆斯特丹",
+      "en": "AMSTERDAM",
+      "start": 1.14,
+      "ink": "dark",
+      "crest": 0.398
+    },
+    {
+      "file": "n10.png",
+      "frames": 12,
+      "zh": "代尔夫特蓝",
+      "en": "DELFT BLUE"
+    },
+    {
+      "file": "n11.png",
+      "frames": 12,
+      "zh": "豪达奶酪",
+      "en": "GOUDA"
+    },
+    {
+      "file": "n12.png",
+      "frames": 12,
+      "zh": "焦糖华夫饼",
+      "en": "STROOPWAFEL"
+    },
+    {
+      "file": "n13.png",
+      "frames": 12,
+      "zh": "咖啡",
+      "en": "KOFFIE"
+    },
+    {
+      "file": "n14.mp4",
+      "frames": 18,
+      "zh": "迷你松饼",
+      "en": "POFFERTJES",
+      "start": 1.32
+    },
+    {
+      "file": "n15.png",
+      "frames": 12,
+      "zh": "木鞋",
+      "en": "KLOMPEN"
+    },
+    {
+      "file": "n16.png",
+      "frames": 12,
+      "zh": "珍珠",
+      "en": "PEARL"
+    },
+    {
+      "file": "n17.png",
+      "frames": 12,
+      "zh": "向日葵",
+      "en": "SUNFLOWER"
+    },
+    {
+      "file": "n18.png",
+      "frames": 12,
+      "zh": "星空",
+      "en": "STARRY NIGHT"
+    },
+    {
+      "file": "n19.png",
+      "frames": 12,
+      "zh": "拱廊市场",
+      "en": "MARKTHAL"
+    },
+    {
+      "file": "n20.png",
+      "frames": 12,
+      "zh": "鹿特丹港",
+      "en": "ROTTERDAM"
+    },
+    {
+      "file": "n21.png",
+      "frames": 12,
+      "zh": "出海",
+      "en": "SETTING SAIL"
+    },
+    {
+      "file": "n22.mp4",
+      "frames": 12,
+      "zh": "瓦登海",
+      "en": "WADDEN SEA",
+      "start": 0.3
+    },
+    {
+      "file": "n23.mp4",
+      "frames": 18,
+      "zh": "滑冰",
+      "en": "ICE SKATING",
+      "start": 1.15,
+      "ink": "dark"
+    },
+    {
+      "file": "n24.mp4",
+      "frames": 96,
+      "zh": "荷兰",
+      "en": "THE NETHERLANDS"
+    }
+  ]
+}
